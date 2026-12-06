@@ -1,0 +1,22 @@
+# Credenziali e configurazioni locali
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+# Dump e immagini flash non destinate alla pubblicazione
+*.bin
+*.hex
+*.uf2
+*.elf
+*.map
+*.dump
+captures/private/
+# Build e toolchain
+build/
+.pio/
+.venv/
+__pycache__/
+*.pyc
+.vscode/
